@@ -1,0 +1,6 @@
+{
+  "name": "Дониш AI — Ёвари Ҳушманд",
+  "description": "Ёвари ҳушманди тоҷикӣ бо Gemini API барои муошират, тарҷума, омӯзиш ва навиштани код.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
